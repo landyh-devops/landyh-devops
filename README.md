@@ -1,6 +1,7 @@
 # Bonjour, je suis Landy 👋
 
 **FR** : Solutions Engineer avec près de 5 ans d’expérience en infrastructure Linux, virtualisation, cloud et automatisation. J’aime automatiser, fiabiliser et documenter les plateformes que je mets en place.
+
 **EN**: Solutions Engineer with nearly 5 years of experience in Linux infrastructure, virtualization, cloud and automation. I enjoy automating, hardening and documenting the platforms I build.
 
 📍 Antananarivo, Madagascar · 🌐 [landyh-devops.github.io](https://landyh-devops.github.io)
